@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap');
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #a09d65;
+  font-family: 'Roboto', sans-serif;
+}
+
+.container {
+  width: 350px;
+  border-radius: 20px;
+  background-color: #494848;
+  padding: 20px;
+  box-shadow: 0 10px 20px rgb(251, 255, 0);
+}
+
+input[type="text"] {
+  width: 100%;
+  height: 75px;
+  border-radius: 20px;
+  border: none;
+  background-color: #d400ff4c;
+  color: #99ff00;
+  text-align: right;
+  font-size: 3em;
+  padding: 20px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+button {
+  height: 60px;
+  border-radius: 20px;
+  border: none;
+  background-color: #36e8ffd6;
+  color: #000000;
+  font-size: 1.5em;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:active {
+  background-color: #0060fab2;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.highlight {
+  background-color: #ffee00cf; 
+}
+
+#clear {
+  grid-column: span 2; 
+  background-color: rgba(255, 0, 0, 0.881); 
+}
+
+#backspace {
+  background-color: #ff9500d2;
+}
+
+#result {
+  grid-column: span 2;
+  background-color: #00ff08db; 
+}
